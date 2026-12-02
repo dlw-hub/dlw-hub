@@ -39,10 +39,6 @@ I specialize in combining artificial intelligence with modern software engineeri
 
 <div align="center">
 
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=ts,js,py,html,css,sql&theme=dark"/>
-
 ### Frontend Development
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,vue,redux,tailwind,sass,vite&theme=dark"/>
@@ -66,17 +62,6 @@ I specialize in combining artificial intelligence with modern software engineeri
 </div>
 
 ---
-
-## 🚀 What I Build
-
-| Artificial Intelligence | Software Engineering |
-| :--- | :--- |
-| LLM-powered applications | Full-stack SaaS platforms |
-| Intelligent AI agents | Scalable backend systems |
-| Retrieval-Augmented Generation | REST & GraphQL APIs |
-| AI evaluation frameworks | Real-time applications |
-| Workflow automation | Database architecture |
-| Prompt engineering | Cloud-native applications |
 
 ---
 
