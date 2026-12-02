@@ -3,14 +3,14 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:143D59,100:00B4D8&height=220&section=header&text=Darren&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Full-Stack%20Software%20Engineer&descAlignY=58&descSize=20"/>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/dlw-hub">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=750&lines=AI+%26+Full-Stack+Software+Engineer;Building+Intelligent+Applications;Turning+Complex+Problems+into+Simple+Solutions;Always+Learning.+Always+Building." alt="Typing SVG"/>
 </a>
 
 <br/>
 
 
-//![Profile Views](https://komarev.com/ghpvc/?username=dlw-hub&color=00b4d8&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=dlw-hub&color=00b4d8&style=for-the-badge&label=PROFILE+VIEWS)
 
 
 </div>
