@@ -1,15 +1,21 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:143D59,100:00B4D8&height=220&section=header&text=Darren&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Full-Stack%20Software%20Engineer&descAlignY=58&descSize=20"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:143D59,100:00B4D8&height=220&section=header&text=Darren&fontSize=72&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Full-Stack%20Software%20Engineer&descAlignY=58&descSize=20"/>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=750&lines=AI+%26+Full-Stack+Software+Engineer;Building+Intelligent+Applications;Turning+Complex+Problems+into+Simple+Solutions;Always+Learning.+Always+Building." alt="Typing SVG"/>
+<a href="https://github.com/dlw-hub">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=750&lines=AI+%26+Full-Stack+Software+Engineer;Building+Intelligent+Applications;Engineering+Scalable+Software+Solutions;Turning+Ideas+Into+Real+Products" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=00b4d8&style=for-the-badge&label=PROFILE+VIEWS)
+<a href="https://github.com/dlw-hub">
+<img src="https://komarev.com/ghpvc/?username=dlw-hub&color=00b4d8&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
+</a>
+
+<a href="https://github.com/dlw-hub?tab=followers">
+<img src="https://img.shields.io/github/followers/dlw-hub?style=for-the-badge&color=143D59&labelColor=0D1117&logo=github" alt="Followers"/>
+</a>
 
 </div>
 
@@ -17,90 +23,121 @@
 
 ## 👨‍💻 About Me
 
-I'm Darren, an AI & Full-Stack Software Engineer passionate about building intelligent, scalable, and reliable software solutions.
+Hi, I'm **Darren**, an AI & Full-Stack Software Engineer passionate about building intelligent, scalable, and reliable software.
 
-I specialize in combining artificial intelligence with modern software engineering to turn complex ideas into practical, production-ready applications.
+I enjoy working at the intersection of artificial intelligence and software engineering, transforming complex technical challenges into practical solutions.
 
-- 🤖 Artificial Intelligence & LLM Applications
-- 💻 Full-Stack Web Application Development
+My work focuses on developing modern web applications, integrating AI capabilities, evaluating AI models, and building reliable backend systems.
+
+- 🤖 AI Engineering & LLM Applications
 - 🧠 AI Model Evaluation & Benchmarking
-- ⚙️ Backend Architecture & API Development
-- ☁️ Cloud Infrastructure & DevOps
+- 💻 Full-Stack Web Application Development
+- ⚙️ Backend Architecture & API Engineering
+- 🔍 Prompt Engineering & AI Agent Evaluation
+- 🚀 Scalable Software & System Design
 - 🌱 Continuous Learning & Open-Source Development
-- 🤝 Open to meaningful collaborations and challenging projects
 
-> Great software is not just about writing code. It's about solving real problems.
+> "Great engineering is about solving meaningful problems, not just writing code."
 
 ---
 
-## 🛠️ Technical Expertise
-
-<div align="center">
+## 🛠️ Tech Stack & Tools
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,html,css,sql&theme=dark"/>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=ts,js,python,html,css,sql&theme=dark"/>
+</div>
 
 ### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,redux,tailwind,sass,vite&theme=dark"/>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,vite&theme=dark"/>
+</div>
 
 ### Backend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,django,flask&theme=dark"/>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma&theme=dark"/>
+</div>
 
-### Artificial Intelligence & Machine Learning
+### Artificial Intelligence
 
-<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv&theme=dark"/>
+<div align="left">
 
-<br/><br/>
+<img src="https://img.shields.io/badge/LLM_Applications-0D1117?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI_Agents-143D59?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-006699?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-663399?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Model_Evaluation-008080?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI_Benchmarking-005F73?style=for-the-badge"/>
 
-![LLMs](https://img.shields.io/badge/Large_Language_Models-0D1117?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-006699?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI_Agents-007ACC?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-663399?style=for-the-badge)
-![Model Evaluation](https://img.shields.io/badge/Model_Evaluation-008080?style=for-the-badge)
+</div>
 
-### Databases & Storage
+### Databases & Infrastructure
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma,supabase&theme=dark"/>
-
-### Cloud & DevOps
-
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,nginx,githubactions,linux&theme=dark"/>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,linux&theme=dark"/>
+</div>
 
 ### Development Tools
 
+<div align="left">
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,bash&theme=dark"/>
-
 </div>
 
 ---
 
-## 🚀 What I Build
+## 🚀 Areas of Expertise
 
-| Artificial Intelligence | Software Engineering |
-| :--- | :--- |
-| LLM-powered applications | Full-stack SaaS platforms |
-| Intelligent AI agents | Scalable backend systems |
-| Retrieval-Augmented Generation | REST & GraphQL APIs |
-| AI evaluation frameworks | Real-time applications |
-| Workflow automation | Database architecture |
-| Prompt engineering | Cloud-native applications |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Artificial Intelligence
+
+- LLM-powered applications
+- AI agents and automation
+- Retrieval-Augmented Generation
+- AI model evaluation
+- Model benchmarking
+- Prompt engineering
+- Coding agent evaluation
+
+</td>
+<td width="50%" valign="top">
+
+### Software Engineering
+
+- Full-stack development
+- Modern web applications
+- REST API development
+- Backend architecture
+- Database design
+- Authentication systems
+- Scalable application development
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
+<a href="https://github.com/dlw-hub">
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=dlw-hub&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+</a>
 
-<img width="49%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+<a href="https://github.com/dlw-hub">
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dlw-hub&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+</a>
 
 <br/><br/>
 
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=10"/>
+<img width="65%" src="https://streak-stats.demolab.com?user=dlw-hub&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
@@ -110,78 +147,74 @@ I specialize in combining artificial intelligence with modern software engineeri
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0d1117&color=00b4d8&line=00b4d8&point=ffffff&area=true&hide_border=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dlw-hub&bg_color=0d1117&color=00b4d8&line=00b4d8&point=ffffff&area=true&hide_border=true" alt="Contribution Activity"/>
 
 </div>
 
 ---
 
-## 🏆 GitHub Achievements
+## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=6"/>
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=dlw-hub&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub Trophies"/>
 
 </div>
 
 ---
 
-## 🎯 Engineering Philosophy
+## 💡 Engineering Philosophy
+
+I believe great software comes from a combination of thoughtful engineering, continuous improvement, and a genuine understanding of the problems being solved.
 
 ```typescript
 const darren = {
+  name: "Darren",
   role: "AI & Full-Stack Software Engineer",
 
-  focus: [
+  interests: [
     "Artificial Intelligence",
-    "Scalable Architecture",
-    "Software Engineering",
-    "Intelligent Automation"
+    "Full-Stack Development",
+    "LLM Engineering",
+    "AI Model Evaluation",
+    "Software Architecture"
   ],
 
   principles: [
     "Write clean and maintainable code",
-    "Build for scalability",
-    "Prioritize reliability and security",
-    "Solve meaningful problems",
+    "Build reliable and scalable systems",
+    "Focus on real-world problems",
+    "Embrace continuous improvement",
     "Never stop learning"
   ],
 
   mindset: "Build. Learn. Improve. Repeat."
 };
+
+export default darren;
 ```
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in discussing artificial intelligence,
-software engineering, innovative products, and potential
-collaboration opportunities.
+I'm always interested in connecting with engineers, AI researchers, developers, and people building innovative products.
+
+If you're interested in AI, software engineering, open-source projects, or potential collaborations, feel free to connect.
 
 <div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/dlw-hub">
+<img src="https://img.shields.io/badge/GitHub-dlw--hub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<br/><br/>
 
-<a href="mailto:YOUR_EMAIL">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+**Open to interesting projects, technical discussions, and meaningful collaborations.**
 
-</div>
+<br/>
 
----
-
-<div align="center">
-
-### Building intelligent software for a better future.
-
-**Thanks for visiting my profile!**
+### Thanks for visiting my profile! 👋
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:143D59,100:00B4D8&height=120&section=footer"/>
 
