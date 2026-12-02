@@ -80,33 +80,6 @@ I specialize in combining artificial intelligence with modern software engineeri
 
 ---
 
-## 🎯 Engineering Philosophy
-
-```typescript
-const darren = {
-  role: "AI & Full-Stack Software Engineer",
-
-  focus: [
-    "Artificial Intelligence",
-    "Scalable Architecture",
-    "Software Engineering",
-    "Intelligent Automation"
-  ],
-
-  principles: [
-    "Write clean and maintainable code",
-    "Build for scalability",
-    "Prioritize reliability and security",
-    "Solve meaningful problems",
-    "Never stop learning"
-  ],
-
-  mindset: "Build. Learn. Improve. Repeat."
-};
-```
-
----
-
 ## 🤝 Let's Connect
 
 I'm always interested in discussing artificial intelligence,
