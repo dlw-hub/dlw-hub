@@ -9,7 +9,9 @@
 
 <br/>
 
+
 ![Profile Views](https://komarev.com/ghpvc/?username=dlw-hub&color=00b4d8&style=for-the-badge&label=PROFILE+VIEWS)
+
 
 </div>
 
@@ -60,18 +62,6 @@ I specialize in combining artificial intelligence with modern software engineeri
 ![AI Agents](https://img.shields.io/badge/AI_Agents-007ACC?style=for-the-badge)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-663399?style=for-the-badge)
 ![Model Evaluation](https://img.shields.io/badge/Model_Evaluation-008080?style=for-the-badge)
-
-### Databases & Storage
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma,supabase&theme=dark"/>
-
-### Cloud & DevOps
-
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,nginx,githubactions,linux&theme=dark"/>
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,bash&theme=dark"/>
 
 </div>
 
